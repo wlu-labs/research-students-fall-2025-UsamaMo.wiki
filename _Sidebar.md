@@ -1,4 +1,4 @@
 ### Literature Review
 - [Overview](Literature-Review)
-- [Paper 1](Paper-1)
+- [Localization and Navigation](Localization and Navigation)
 - [Paper 2](Paper-2)
