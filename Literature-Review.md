@@ -6,4 +6,4 @@ Research Papers Literature Review
 4) Localization and Navigation for Indoor Mobile Robot Based on ROS
 5) Improvement of Cooperative Localization for Heterogeneous Mobile Robots
 6) Mapping and Localization of Cooperative Robots by ROS and SLAM in an unknown working area
-7) 
+7) ROS Based Distributed MultiRobot Localization and Orientation Strategy for Heterogeneous Robots
