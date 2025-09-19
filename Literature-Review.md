@@ -4,3 +4,6 @@ Research Papers Literature Review
 2) VLN-Game: Vision-Language Equilibrium Search for Zero-Shot Semantic Navigation
 3) Mobile Robot Self-Localization without Explicit Landmarks
 4) Localization and Navigation for Indoor Mobile Robot Based on ROS
+5) Improvement of Cooperative Localization for Heterogeneous Mobile Robots
+6) Mapping and Localization of Cooperative Robots by ROS and SLAM in an unknown working area
+7) 
