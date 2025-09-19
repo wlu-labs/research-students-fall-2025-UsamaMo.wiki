@@ -1,0 +1,8 @@
+| Field               | Entry |
+|---------------------|-------|
+| **Title and Citation** | A ROS-based Distributed Multi-Robot Localization and Orientation Strategy for Heterogeneous Robots. Espinoza, F.; Riaño, D.; Alvares, A. J. *Journal of Intelligent & Robotic Systems* 2023. https://doi.org/10.1007/s11370-023-00457-7 |
+| **Objectives**        | To develop a distributed strategy that allows heterogeneous robots to localize and determine orientation relative to each other in indoor environments, using ROS and low-cost sensors. |
+| **Data/Methods**      | - Framework built on Robot Operating System (ROS) <br> - Heterogeneous robots: differential-drive robots and holonomic platforms <br> - Sensors: odometry, IMU, and onboard cameras <br> - Uses ArUco markers for relative orientation and positioning <br> - Distributed algorithm where each robot computes localization without central control <br> - Implemented and tested in both simulation and real robots |
+| **Results & Performances** | - Robots achieved successful cooperative localization in indoor unknown areas <br> - System worked without GPS or external motion capture systems <br> - Orientation estimation using ArUco markers improved accuracy compared to odometry alone <br> - The distributed design increased scalability and robustness |
+| **Future Scope**      | - Extend approach to larger robot teams <br> - Improve accuracy in dynamic or cluttered environments <br> - Integrate more advanced SLAM methods <br> - Apply to real-world multi-robot applications such as warehouse automation or SAR missions |
+| **Notes/Keywords**    | ROS, multi-robot localization, heterogeneous robots, distributed systems, orientation, ArUco markers, cooperative robotics |
