@@ -6,4 +6,4 @@
 - [ROS Based Mapping](ROS-Based-Mapping)
 - [Heterogeneous Cooperative Localization](Improvement-of-Cooperative-Localization-for-Heterogeneous-Mobile-Robots)
 - [Cooperative Robots ROS SLAM Mapping and Localization](Mapping-and-Localization-of-Cooperative-Robots-by-ROS-and-SLAM-in-Unknown-Working-Area)
-- [ROS Based Distributed Multi Robot Localization](ROS‐based-Distributed-Multi‐Robot-Localization-and-Orientation-Strategy-for Heterogeneous-Robots)
+- [ROS Based Distributed Multi Robot Localization](ROS-Based-Distributed-MultiRobot-Localization-and-Orientation-Strategy-for Heterogeneous-Robots)
